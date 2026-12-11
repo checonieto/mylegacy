@@ -19,6 +19,11 @@
       "name": "Living Memory Website",
       "path": "web",
       "framework": "web"
+    },
+    {
+      "name": "My Story, My Legacy Android",
+      "path": "android",
+      "framework": "kotlin"
     }
   ]
 }
